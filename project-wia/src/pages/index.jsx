@@ -189,9 +189,15 @@ export default function Home({ initialKuota, initialPendaftaran }) {
 
         {/* Hero Content */}
         <div className="relative z-10 max-w-4xl space-y-5">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/20 border border-orange-500/30 text-xs font-black text-[#F97316]">
-            <ShieldCheck className="w-3.5 h-3.5 text-[#F97316]" />
-            <span>Gerakan Transparansi PPDB SMAN • WIA 2026</span>
+          <div className="flex flex-wrap items-center gap-2">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/20 border border-orange-500/30 text-xs font-black text-[#F97316]">
+              <ShieldCheck className="w-3.5 h-3.5 text-[#F97316]" />
+              <span>Gerakan Transparansi PPDB SMAN • WIA 2026</span>
+            </div>
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-500/40 text-xs font-black text-amber-300">
+              <AlertCircle className="w-3.5 h-3.5 text-amber-400 shrink-0" />
+              <span>Prototype lomba, bukan situs resmi. Data contoh.</span>
+            </div>
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-black tracking-tight leading-[1.15]">

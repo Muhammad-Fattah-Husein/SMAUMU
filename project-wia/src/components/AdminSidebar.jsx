@@ -47,6 +47,10 @@ export default function AdminSidebar() {
           </div>
         </div>
 
+        <div className="px-2.5 py-2 rounded-xl bg-amber-500/15 border border-amber-500/35 text-amber-300 text-[10px] font-bold leading-snug">
+          Prototype lomba, bukan situs resmi. Data contoh.
+        </div>
+
         {/* Navigation Section */}
         <div className="space-y-0.5">
           <p className="text-[10px] font-bold uppercase tracking-wider text-slate-500 px-2.5 mb-1.5">

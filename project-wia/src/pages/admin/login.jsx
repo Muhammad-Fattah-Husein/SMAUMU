@@ -46,6 +46,9 @@ export default function AdminLoginPage() {
           <p className="text-xs text-slate-400">
             Akses Terbatas: Dinas Pendidikan & Tim Verifikator Independen
           </p>
+          <p className="inline-block px-3 py-1 rounded-full bg-amber-500/15 border border-amber-500/35 text-amber-300 text-[11px] font-bold">
+            Prototype lomba, bukan situs resmi. Data contoh.
+          </p>
         </div>
 
         {/* Pemberitahuan Tidak Ada Registrasi Admin */}

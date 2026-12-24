@@ -75,6 +75,9 @@ export default function Footer() {
             <p className="text-slate-400 text-xs leading-relaxed max-w-sm">
               Portal transparansi penerimaan siswa baru SMAN berbasis data terbuka, verifikasi integritas koordinat, dan pencatatan audit publik.
             </p>
+            <p className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/15 border border-amber-500/35 text-amber-300 text-xs font-bold">
+              Prototype lomba, bukan situs resmi. Data contoh.
+            </p>
           </div>
 
           <div>
